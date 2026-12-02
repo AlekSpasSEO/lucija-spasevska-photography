@@ -199,3 +199,14 @@ body:has(.viewer[open]){overflow:hidden}
   .nav{gap:.45rem}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.cover img{transition:none}}
+.biography-more { margin-top: 1rem; }
+.biography-more summary {
+  width: fit-content;
+  padding: .5rem .25rem .5rem 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+.biography-more summary:focus-visible { outline: 3px solid #60751d; outline-offset: 4px; }
+.biography-more[open] summary { margin-bottom: .5rem; }
+.biography-more:not([open]) .when-open,
+.biography-more[open] .when-closed { display: none; }
